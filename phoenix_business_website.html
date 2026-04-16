@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Phoenix | Creative Store</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:'Poppins',sans-serif;background:#0a0a0a;color:#fff}
+
+/* BLUR BG */
+body::before{
+content:"";position:fixed;width:100%;height:100%;
+background:url('https://images.unsplash.com/photo-1518770660439-4636190af475') center/cover;
+filter:blur(80px);opacity:0.25;z-index:-1}
+
+header{display:flex;justify-content:space-between;align-items:center;padding:20px;background:rgba(0,0,0,0.6);backdrop-filter:blur(10px)}
+header h1{color:#ff4d5a}
+nav a{color:#fff;margin:0 10px;text-decoration:none}
+nav a:hover{color:#ff4d5a}
+
+section{padding:60px 20px;text-align:center}
+
+.hero h2{font-size:2.5rem}
+.btn{margin-top:20px;padding:12px 25px;border:none;border-radius:25px;background:linear-gradient(45deg,#ff4d5a,#ff7a18);color:#fff;cursor:pointer}
+
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px;margin-top:20px}
+.card{background:rgba(255,255,255,0.05);padding:20px;border-radius:15px;backdrop-filter:blur(10px)}
+.card img{width:100%;border-radius:10px}
+
+.price{color:#ff7a18}
+
+.buy-btn{margin-top:10px;padding:10px;border:none;border-radius:20px;background:#ff4d5a;color:#fff;cursor:pointer}
+
+footer{padding:20px;text-align:center;background:rgba(0,0,0,0.6)}
+</style>
+
+<script>
+function buyNow(product, price){
+  const phone = "91XXXXXXXXXX";
+  const message = `Hello Phoenix, I want to buy ${product} for ${price}`;
+  window.open(`https://wa.me/${phone}?text=${encodeURIComponent(message)}`,'_blank');
+}
+</script>
+
+</head>
+<body>
+
+<header>
+<h1>Phoenix</h1>
+<nav>
+<a href="#">Home</a>
+<a href="#services">Services</a>
+<a href="#portfolio">Portfolio</a>
+<a href="#shop">Shop</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+
+<section class="hero">
+<h2>Ignite Your Brand with Phoenix 🔥</h2>
+<p>Creative logo design & branding that sells.</p>
+<button class="btn">Hire Me</button>
+</section>
+
+<section id="services">
+<h2>Services</h2>
+<div class="grid">
+<div class="card"><h3>Logo Design</h3></div>
+<div class="card"><h3>Brand Identity</h3></div>
+<div class="card"><h3>Social Media Design</h3></div>
+</div>
+</section>
+
+<section id="portfolio">
+<h2>My Designs</h2>
+<div class="grid">
+<div class="card"><img src="https://via.placeholder.com/400"><p>Design 1</p></div>
+<div class="card"><img src="https://via.placeholder.com/400"><p>Design 2</p></div>
+<div class="card"><img src="https://via.placeholder.com/400"><p>Design 3</p></div>
+</div>
+</section>
+
+<section id="shop">
+<h2>Buy Designs</h2>
+<div class="grid">
+<div class="card">
+<img src="https://via.placeholder.com/400">
+<h3>Modern Logo</h3>
+<p class="price">₹499</p>
+<button class="buy-btn" onclick="buyNow('Modern Logo','₹499')">Buy</button>
+</div>
+<div class="card">
+<img src="https://via.placeholder.com/400">
+<h3>Minimal Logo</h3>
+<p class="price">₹999</p>
+<button class="buy-btn" onclick="buyNow('Minimal Logo','₹999')">Buy</button>
+</div>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact</h2>
+<p>Email: your@email.com</p>
+<p>WhatsApp: +91XXXXXXXXXX</p>
+</section>
+
+<footer>
+<p>© 2026 Phoenix</p>
+</footer>
+
+</body>
+</html>
